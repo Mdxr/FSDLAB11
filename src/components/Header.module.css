@@ -1,0 +1,24 @@
+.header {
+  background: linear-gradient(135deg, #0b2419 0%, #14532d 55%, #047857 100%);
+  color: #f8faf8;
+  padding: 28px 16px;
+  text-align: center;
+  border-bottom: 1px solid rgba(52, 211, 153, 0.25);
+}
+
+.title {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  opacity: 0.85;
+}
+
+/* Media query: smaller title on phone-sized screens */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.4rem;
+  }
+}

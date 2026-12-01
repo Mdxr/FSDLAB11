@@ -1,0 +1,26 @@
+/* Responsive grid: several columns on a wide screen, one column on a phone */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px 24px;
+}
+
+.note {
+  margin: 0;
+  padding: 4px 10px;
+  align-self: flex-start;
+  border-radius: 6px;
+  background: rgba(217, 119, 6, 0.16);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  color: #a3a8a4;
+}

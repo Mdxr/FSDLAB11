@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: #181c1a;
+  border: 1px solid #27322c;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+/* A pseudo-class: this is something inline styles cannot do */
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #10b981;
+  box-shadow: 0 10px 24px rgba(16, 185, 129, 0.14);
+}
+
+/* Available: green accent */
+.available {
+  border-top: 4px solid #10b981;
+}
+
+/* Not available: grey accent */
+.unavailable {
+  border-top: 4px solid #57534e;
+  opacity: 0.78;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #f4f5f4;
+}
+
+.role {
+  margin: 0;
+  font-weight: 600;
+  color: #34d399;
+}
+
+.email {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #a3a8a4;
+}
+
+.notAvailable {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #a8a29e;
+}
+
+.track {
+  height: 8px;
+  overflow: hidden;
+  background: #252b28;
+  border-radius: 999px;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, #059669, #34d399);
+}
+
+.levelText {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #a3a8a4;
+}
+
+.button {
+  margin-top: auto;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #059669;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.button:hover {
+  background: #047857;
+}
